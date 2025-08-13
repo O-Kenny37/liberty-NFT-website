@@ -1,0 +1,513 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="./styles.css" rel="stylesheet">
+</head>
+
+<body>
+  <!-- <h1 class="text-3xl font-bold underline bg-black-500 text-white text-center mt-4">
+    Welcome to Tailwind Css!
+  </h1>
+
+  <div class="bg-violet-500 h-10 w-full border-2 border-violet-600 my-8 rounded-md flex justify-center items-center">
+    <h2 class="text-center text-lg font-extrabold font-mono text-[25px] text-[#ff3E]">Hello</h2>
+  </div> -->
+
+  <!-- <div class="flex justify-center flex-col items-center space-y-6 mt-10">
+    <div class="h-16 w-16  bg-blue-500"></div>
+    <div class="h-16 w-16 rounded-full bg-red-500"></div>
+    <div class="h-16 w-16  bg-yellow-500"></div>
+  </div> -->
+
+  <!-- <div class="grid grid-cols-3 gap-2 mt-10 mx-10">
+    <div class="h-16  bg-blue-500"></div>
+    <div class="h-16 rounded-full bg-red-500"></div>
+    <div class="h-16  bg-yellow-500"></div>
+  </div> -->
+
+  <!-- <div class="text-center max-sm:text-right md:bg-blue-700">
+    <p class="text-white">I appear on screens larger than 768px</p>
+  </div> -->
+
+  <!-- <div class="max-sm:text-cyan-400 max-sm:text-[2rem] md:text-amber-100 text-[4rem]">
+    <p>I appear on screens larger than 768px</p>
+  </div> -->
+<!--   <header> -->
+    <!-- <div class="flex items-center justify-around">
+
+      <div class="logo">
+        <p class="text-4xl text-fuchsia-800 max-sm:text-3xl max-sm:text-blue-500">Kenz</p>
+      </div>
+      
+      <nav class=" w-full relative md:w-fit">
+        <ul class="flex max-sm:block max-sm:bg-blue-400 max-sm:w-full max-sm:absolute max-sm:top-10">
+          <li class="pr-10"><a href="#">Home</a></li>
+          <li class="pr-10"><a href="#">About</a></li>
+          <li class="pr-10"><a href="#">Services</a></li>
+          <li class="pr-10"><a href="#">Testimonials</a></li>
+          <li class="pr-10"><a href="#">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="hamburger_span">
+        <span class="span1"></span>
+        <span class="span2"></span>
+        <span class="span3"></span>
+      </div>
+
+  </div>
+  </header> -->
+<!-- 
+<header class="relative">
+  <div class="max-sm:flex items-center justify-between">
+
+    <div class="sm:bg-white flex items-center gap-10 justify-around h-fit rounded-full ml-10 mr-10 sm:gap-10">
+
+      <div>
+        <img src="/disc/img/logo.png" class="max-sm:w-auto sm:w-full" alt="">
+      </div>
+      
+      <nav class="max-sm:absolute top-1 right-0 max-sm:bg-blue-500 max-sm:w-full">
+
+        <ul class="flex gap-10 max-sm:block p-10">
+
+          <li><a href="#" class="bg-violet-600 rounded-full pr-5 pl-5 pt-2 pb-2 w-fit text-white text-[10px]">Home</a></li>
+
+          <li class="max-sm:p-4 sm:text-[10px]"><a href="#explore">Explore</a></li>
+
+            <li class="max-sm:p-4 sm:text-[10px]"><a href="#itemDetails">Item Details</a></li>
+
+            <li class="max-sm:p-4 sm:text-[10px]"><a href="#author">Author</a></li>
+
+            <li class="max-sm:p-4 sm:text-[10px]"><a href="#create">Create Yours</a></li>
+          </ul>
+
+        </nav>
+
+      </div>
+
+      <div class="h-10 w-10 bg-violet-500 mr-1 relative hidden max-sm:flex">
+        <span class="h-1.5 w-6 bg-white absolute top-2 right-2"></span>
+        <span class="h-1.5 w-6 bg-white absolute top-4 right-2"></span>
+        <span class="h-1.5 w-6 bg-white absolute top-6 right-2"></span>
+      </div>
+      
+    </div>
+</header> -->
+
+
+<header>
+    <div class="relative bg-white rounded-full pl-5 max-sm:py-2 flex items-center justify-between max-sm:mx-3 sm:mx-2 md:mx-10">
+
+      <div>
+        <img src="/disc/img/logo.png" alt="logo" class="max-sm:w-40 sm:w-35 md:w-40 lg:w-auto">
+      </div>
+      
+      <nav class="max-sm:absolute max-sm:hidden top-1 right-0 max-sm:w-full">
+        <!-- max-sm:bg-white -->
+        <ul class="flex items-center max-sm:block sm:p-3 md:p-6">
+
+          <li><a href="#" class="max-sm:px-5 text-white py-1 rounded-full bg-violet-500 sm:px-4 m-2 text-[13px] lg:text-[15px] lg:mr-5">Home</a></li>
+
+          <li class="max-sm:p-3 m-2 text-[13px] md:ml-3 lg:text-[15px] lg:mr-5"><a href="#explore">Explore</a></li>
+
+            <li class="max-sm:p-3 m-2 text-[13px] md:ml-3 lg:text-[15px] lg:mr-5"><a href="#itemDetails">Item Details</a></li>
+
+            <li class="max-sm:p-3 m-2 text-[13px] md:ml-3 lg:text-[15px] lg:mr-5"><a href="#author">Author</a></li>
+
+            <li class="max-sm:p-3 m-2 text-[13px] md:ml-3 lg:text-[15px] lg:mr-5"><a href="#create">Create Yours</a></li>
+          </ul>
+        </nav>
+
+      </div>
+
+      <div class="max-sm:block hidden">
+        <span class="h-1.5 w-6 bg-violet-800 absolute top-10 right-10"></span>
+        <span class="h-1.5 w-6 bg-violet-800 absolute top-12 right-10"></span>
+        <span class="h-1.5 w-6 bg-violet-800 absolute top-14 right-10"></span>
+      </div>
+      
+    </div>
+    <!-- //////////////HERO///////// -->
+<div class="max-sm:flex max-sm:flex-col items-center justify-center max-sm:text-center sm:flex text-left sm:mx-2 md:mx-15 pt-10">
+  
+  <div class="text-white px-4">
+
+      <p class="max-sm:text-[12px] pb-3">Liberty NFT Market</p>
+
+      <p class="max-sm:text-[20px] font-bold pb-4 sm:text-[23px] sm:text-[25px] lg:text-3xl lg:w-[70%] xl:text-4xl lg:leading-relaxed">CREATE, SELL & COLLECT TOP NFT'S.</p>
+
+      <p class="max-sm:text-[12px] sm:text-[12px] sm:w-[100%] max-sm:pb-5 md:pb-8 lg:text-[20px] lg:w-[70%] leading-relaxed">Liberty NFT Market is a really cool and professional design for your NFT websites. This HTML CSS template is based on Tailwind and it is designed for NFT related web portals. Liberty can be freely downloaded from Template free css templates.</p>
+
+      <button class="border-1 rounded-full px-3 py-2 text-[12px] mr-2 lg:text-[15px]">Explore Top NFTs</button>
+
+      <button class="bg-violet-700 border-1 rounded-full px-3 py-2 text-[12px] max-sm:mb-10 lg:text-[15px]">Watch Our Videos</button>
+    </div>
+
+    <div>
+      <img src="/disc/img/banner-02.png" alt="" class="max-sm:w-100 sm:w-200 sm:h-80 lg:w-350 lg:h-100  xl:h-150">
+    </div>
+    
+  </div>
+  </header>
+<!-- ///////////MAIN////////// -->
+  <main>
+
+    <section id="explore" class="pt-10 px-1">
+      
+      <div class="pb-20">
+
+      <div class="flex justify-center">
+        <div class="w-14 h-0.5 bg-violet-700"></div>
+      </div>
+      
+      <p class="text-center pt-2 pb-10 text-white">Browse Through Our <span class="text-violet-700">Categories</span> Here.</p>
+      
+      <div class="flex gap-4 justify-center flex-wrap px-3">
+
+        <div class="w-25 h-20 bg-blue-200 rounded-md flex items-center justify-center sm:w-28 sm:h-25 md:w-35 md:h-30 xl:w-50 xl:h-40 flex-col">
+        <div class="w-10 h-10 bg-black rounded-full sm:w-12 sm:h-12 md:w-15 md:h-15 mb-2 xl:h-20 xl:w-20 flex justify-center items-center">
+          <img src="/disc/img/icon-01.png" alt="">
+        </div>
+        <p class="text-[11px]">Blockchain</p>
+      </div>
+      
+      <div class="w-25 h-20 bg-blue-200 rounded-md flex items-center justify-center sm:w-28 sm:h-25 md:w-35 md:h-30 xl:w-50 xl:h-40 flex-col">
+        <div class="w-10 h-10 bg-black rounded-full sm:w-12 sm:h-12 md:w-15 md:h-15 mb-2 flex justify-center xl:h-20 xl:w-20 flex items-center">
+          <img src="/disc/img/icon-02.png" alt="">
+        </div>
+        <p class="text-[11px]">Digital Art</p>
+      </div>
+      
+      <div class="w-25 h-20 bg-blue-200 rounded-md flex items-center justify-center sm:w-28 sm:h-25 md:w-35 md:h-30 xl:w-50 xl:h-40 flex-col">
+        <div class="w-10 h-10 bg-black rounded-full sm:w-12 sm:h-12 md:w-15 md:h-15  xl:h-20 xl:w-20 mb-2 flex justify-center items-center">
+          <img src="/disc/img/icon-03.png" alt="">
+        </div>
+        <p class="text-[11px]">Music Art</p>
+      </div>
+
+        <div class="w-25 h-20 bg-blue-200 rounded-md flex items-center justify-center sm:w-28 sm:h-25 md:w-35 md:h-30 xl:w-50 xl:h-40 flex-col">
+        <div class="w-10 h-10 bg-black rounded-full sm:w-12 sm:h-12 md:w-15 md:h-15 xl:h-20 xl:w-20 mb-2 flex justify-center items-center">
+          <img src="/disc/img/icon-04.png" alt="">
+        </div>
+        <p class="text-[11px]">Valuable</p>
+      </div>
+      
+      <div class="w-25 h-20 bg-blue-200 rounded-md flex items-center justify-center sm:w-28 sm:h-25 md:w-35 md:h-30 xl:w-50 xl:h-40 flex-col">
+        <div class="w-10 h-10 bg-black rounded-full sm:w-12 sm:h-12 md:w-15 md:h-15 xl:h-20 xl:w-20 mb-2 flex justify-center items-center">
+          <img src="/disc/img/icon-05.png" alt="">
+        </div>
+        <p class="text-[11px]">Virtual World</p>
+      </div>
+
+        <div class="w-25 h-20 bg-blue-200 rounded-md flex items-center justify-center sm:w-28 sm:h-25 md:w-35 md:h-30 xl:w-50 xl:h-40 flex-col">
+        <div class="w-10 h-10 bg-black rounded-full sm:w-12 sm:h-12 md:w-15 md:h-15 xl:h-20 xl:w-20 mb-2 flex justify-center items-center">
+          <img src="/disc/img/icon-06.png" alt="">
+        </div>
+        <p class="text-[11px]">Triple NFT</p>
+        </div>
+
+      </div>
+      </div>
+<!-- ///////////////////// -->
+
+     <div class="flex justify-center">
+        <div class="w-14 h-0.5 bg-violet-700"></div>
+      </div>
+      
+      <p class="text-center pt-2 pb-10 text-white">Explore Some Hot <span class="text-violet-700">Collections</span> In Market.</p>
+      
+
+  <div class="text-white bg-blue-1500 flex flex-wrap max-sm:items-center justify-center gap-20 pb-40">
+
+      <div class="w-[fit-content] rounded-md">
+        <img src="/disc/img/collection-01.jpg" alt="" class="rounded-t-xl md:w-80 xl:w-full">
+
+        <div class="pt-6 px-4">
+          <p class="pb-3 mb-3 border-b-1 font-bold">Bored Ape Kennel Club</p>
+          <div class="flex justify-between">
+            <div class="pb-4">
+              <p class="max-sm:text-[13px]">Rome In Collection</p> 
+              <p class="font-bold">324/324</p>
+            </div>
+            <div>
+              <p class="max-sm:text-[13px]">Category</p> 
+              <p class="font-bold">Visual Art</p>
+            </div>
+          </div>
+          <button class="max-sm:text-[13px] bg-violet-600 w-full py-2 rounded-full right-[0.8px]">Explore Bored Apps</button>
+        </div>
+      </div>
+
+      <div class="w-[fit-content] rounded-md">
+        <img src="/disc/img/collection-01.jpg" alt="" class="rounded-t-xl md:w-80 xl:w-full">
+
+        <div class="pt-6 px-4">
+          <p class="pb-3 mb-3 border-b-1 font-bold">Genesis Collective Statue</p>
+          <div class="flex justify-between">
+            <div class="pb-4">
+              <p class="max-sm:text-[13px]">Rome In Collection</p> 
+              <p class="font-bold">324/324</p>
+            </div>
+            <div>
+              <p class="max-sm:text-[13px]">Category</p> 
+              <p class="font-bold">Music Art</p>
+            </div>
+          </div>
+          <button class="max-sm:text-[13px] bg-violet-600 w-full py-2 rounded-full right-[0.8px]">Explore Bored Apps</button>
+        </div>
+      </div>
+
+
+      <div class="w-[fit-content] rounded-md">
+        <img src="/disc/img/collection-01.jpg" alt="" class="rounded-t-xl md:w-80 xl:w-full">
+
+        <div class="pt-6 px-4">
+          <p class="pb-3 mb-3 border-b-1 font-bold">Worldwide Artwork Ground</p>
+          <div class="flex justify-between">
+            <div class="pb-4">
+              <p class="max-sm:text-[13px]">Rome In Collection</p> 
+              <p class="font-bold">324/324</p>
+            </div>
+            <div>
+              <p class="max-sm:text-[13px]">Category</p> 
+              <p class="font-bold">Blockchain</p>
+            </div>
+          </div>
+          <button class="max-sm:text-[13px] bg-violet-600 w-full py-2 rounded-full right-[0.8px]">Explore Bored Apps</button>
+        </div>
+      </div>
+
+  </div>
+    </section>
+<!-- ////////////////////// -->
+
+<section id="sectionC" class="text-white pb-30">
+  <div class="px-2 pb-6 pt-10">
+      <div class="text-white pt-5 sm:flex justify-around items-center">
+        <p class="sectionC_title relative max-sm:text-[13px] max-sm:text-center pb-3">Create Your NFT & Put It On The Market.</p>
+        <button class="max-sm:text-[13px] bg-violet-700 py-2 max-sm:w-full rounded-full mb-3 px-3">Create Your NFT Now</button>
+      </div>
+  </div>
+
+
+  <div class="flex max-sm:flex-wrap sm:flex-wrap md:flex-nowrap lg:flex-nowrap pt-6 px-2 max-sm:text-center max-sm:flex-col sm:text-center gap-10">
+
+    <div class="border-r-1">
+      <div class="max-sm:flex max-sm:justify-center sm:flex sm:justify-center">
+      <div class="bg-white rounded-full flex items-center justify-center mb-4 w-15 h-15">
+        <img src="/disc/img/icon-02.png" alt="">
+      </div>
+      </div>
+      <p class="font-bold pb-3">Set Up Your Wallet</p>
+      <p class="max-sm:text-[13px] md:text-[14px] leading-relaxed sm:mx-auto sm:w-[80%] lg:w-[80%]">NFT means Non-Fungible Token that are used in digital cryptocurrency markets. There are many different kinds of NFTs in the industry.</p>
+    </div>
+
+    <div class="border-r-1 pr-4">
+       <div class="max-sm:flex max-sm:justify-center sm:flex sm:justify-center">
+      <div class="bg-white rounded-full flex items-center justify-center mb-4 w-15 h-15">
+        <img src="/disc/img/icon-04.png" alt="">
+      </div>
+      </div>
+      <p class="font-bold pb-3">Add Your Digital NFT</p>
+      <p class="max-sm:text-[13px] md:text-[14px] leading-relaxed sm:mx-auto sm:w-[80%] lg:w-[100%]">Threre are 5 different HTML pages included in this NFT <span class="text-cyan-400">website template.</span> You can edit or modify any section on any page as you require.</p>
+    </div>
+
+    <div>
+       <div class="max-sm:flex max-sm:justify-center sm:flex sm:justify-center">
+      <div class="bg-white rounded-full flex items-center justify-center mb-4 w-15 h-15">
+        <img src="/disc/img/icon-06.png" alt="">
+      </div>
+      </div>
+      <p class="font-bold pb-3">Sell Your NFT & Make Profit</p>
+      <p class="max-sm:text-[13px] md:text-[14px] leading-relaxed sm:mx-auto sm:w-[80%] lg:w-[100%]">If you would like to support our TemplateMO website, please visit <span class="text-cyan-400">our contact page</span> to make a PayPal contibution. Thank you.</p>
+    </div>
+
+  </div>
+</section>
+<!-- ///////////////////////////// -->
+
+<section id="sectionD" class="text-white pt-20">
+  <div class="md:flex md:items-center md:justify-around px-2 pb-10">
+
+    <p class="sectionD_title relative pb-3 text-center max-sm:text-[13px] sm:text-[14px] lg:text-[15px]">
+      <span class="text-violet-700">Items</span> Currently In The Market.
+    </p>
+    <div class="max-sm:text-[13px] max-sm:flex max-sm:justify-center max-sm:flex-wrap sm:text-[13px] sm:flex sm:justify-center lg:text-[15px]">
+
+      <button class="bg-violet-700 rounded-full px-3 py-1 m-1">All Items</button>
+      <button class="bg-violet-700 rounded-full px-3 py-1 m-1">Music Art</button>
+      <button class="bg-violet-700 rounded-full px-3 py-1 m-1">Digital Art</button>
+      <button class="bg-violet-700 rounded-full px-3 py-1 m-1">Blockchain</button>
+      <button class="bg-violet-700 rounded-full px-3 py-1 m-1">Virtual</button>
+
+    </div>
+  </div>
+  <!-- ///////////////////////////// -->
+
+<div class="flex flex-wrap gap-6 justify-center pb-20">
+
+   <div class="bg-blue-700 w-auto h-auto flex gap-4 flex-wrap rounded-[15px] p-4 max-sm:text-[13px]">
+
+    <!-- /// -->
+    <div>
+      <img src="/disc/img/market-01.jpg" class="rounded-[20px] object-cover max-sm:w-[400px] max-sm:h-[300px]">
+    </div>
+
+    <div>
+
+      <p class="font-bold pb-5">Music Art Super Item</p>
+      <div class="flex gap-2 border-b-1 pb-5 mb-5">
+        <div><img src="/disc/img/single-author.jpg" class="w-10 h-10 rounded-full"></div>
+        <div>
+          <p class="max-sm:text-[13px]">Liberty Artist</p>
+          <p class="text-violet-700 max-sm:text-[13px]">@libertyart</p>
+        </div>
+      </div>
+
+      <div class="flex gap-4">
+        <div>
+          <p class="pb-3">Current Bid</p>
+          <p class="font-bold pb-3">2.03 ETH</p>
+          <p>($8,240,50)</p>
+        </div>
+
+        <div>
+          <p class="pb-3">Ends In</p>
+          <p class="font-bold pb-3">4D 08H 15M 42S</p>
+          <p>(July 24th 2025)</p>
+        </div>
+      </div>
+
+      <p class="text-violet-700 underline max-sm:text-[13px] pt-13">View Item Details</p>
+    </div>
+   
+   </div>
+<!-- ///////////////////// -->
+   <div class="bg-blue-700 w-auto h-auto flex gap-4 flex-wrap rounded-[15px] p-4 max-sm:text-[13px]">
+
+    <div>
+      <img src="/disc/img/market-01.jpg" class="rounded-[20px] object-cover max-sm:w-[400px] max-sm:h-[300px]">
+    </div>
+
+    <div>
+
+      <p class="font-bold pb-5">Music Art Super Item</p>
+      <div class="flex gap-2 border-b-1 pb-5 mb-5">
+        <div><img src="/disc/img/single-author.jpg" class="w-10 h-10 rounded-full"></div>
+        <div>
+          <p class="max-sm:text-[13px]">Liberty Artist</p>
+          <p class="text-violet-700 max-sm:text-[13px]">@libertyart</p>
+        </div>
+      </div>
+
+      <div class="flex gap-4">
+        <div>
+          <p class="pb-3">Current Bid</p>
+          <p class="font-bold pb-3">2.03 ETH</p>
+          <p>($8,240,50)</p>
+        </div>
+
+        <div>
+          <p class="pb-3">Ends In</p>
+          <p class="font-bold pb-3">4D 08H 15M 42S</p>
+          <p>(July 24th 2025)</p>
+        </div>
+      </div>
+
+      <p class="text-violet-700 underline max-sm:text-[13px] pt-13">View Item Details</p>
+    </div>
+   
+   </div>
+   <!-- ///////////////////// -->
+
+<!-- ///////////////////// -->
+   <div class="bg-blue-700 w-auto h-auto flex gap-4 flex-wrap rounded-[15px] p-4 max-sm:text-[13px]">
+
+    <div>
+      <img src="/disc/img/market-01.jpg" class="rounded-[20px] object-cover max-sm:w-[400px] max-sm:h-[300px]">
+    </div>
+
+    <div>
+
+      <p class="font-bold pb-5">Music Art Super Item</p>
+      <div class="flex gap-2 border-b-1 pb-5 mb-5">
+        <div><img src="/disc/img/single-author.jpg" class="w-10 h-10 rounded-full"></div>
+        <div>
+          <p class="max-sm:text-[13px]">Liberty Artist</p>
+          <p class="text-violet-700 max-sm:text-[13px]">@libertyart</p>
+        </div>
+      </div>
+
+      <div class="flex gap-4">
+        <div>
+          <p class="pb-3">Current Bid</p>
+          <p class="font-bold pb-3">2.03 ETH</p>
+          <p>($8,240,50)</p>
+        </div>
+
+        <div>
+          <p class="pb-3">Ends In</p>
+          <p class="font-bold pb-3">4D 08H 15M 42S</p>
+          <p>(July 24th 2025)</p>
+        </div>
+      </div>
+
+      <p class="text-violet-700 underline max-sm:text-[13px] pt-13">View Item Details</p>
+    </div>
+   
+   </div>
+   <!-- ///////////////////// -->
+
+<!-- ///////////////////// -->
+   <div class="bg-blue-700 w-auto h-auto flex gap-4 flex-wrap rounded-[15px] p-4 max-sm:text-[13px]">
+
+    <div>
+      <img src="/disc/img/market-01.jpg" class="rounded-[20px] object-cover max-sm:w-[400px] max-sm:h-[300px]">
+    </div>
+
+    <div class="flex flex-col">
+
+      <p class="font-bold pb-5">Music Art Super Item</p>
+      <div class="flex gap-2 border-b-1 pb-5 mb-5">
+        <div><img src="/disc/img/single-author.jpg" class="w-10 h-10 rounded-full"></div>
+        <div>
+          <p class="max-sm:text-[13px]">Liberty Artist</p>
+          <p class="text-violet-700 max-sm:text-[13px]">@libertyart</p>
+        </div>
+      </div>
+
+      <div class="flex gap-4">
+        <div>
+          <p class="pb-3">Current Bid</p>
+          <p class="font-bold pb-3">2.03 ETH</p>
+          <p>($8,240,50)</p>
+        </div>
+
+        <div>
+          <p class="pb-3">Ends In</p>
+          <p class="font-bold pb-3">4D 08H 15M 42S</p>
+          <p>(July 24th 2025)</p>
+        </div>
+      </div>
+
+      <p class="text-violet-700 underline max-sm:text-[13px] pt-13">View Item Details</p>
+    </div>
+   
+   </div>
+   <!-- ///////////////////// -->
+
+   <!-- ///////////////////// -->
+  </div>
+</section>
+</main>
+
+<footer class="text-white px-2 max-sm:text-[12px] text-center">
+  <p class="pb-2 pt-6">Copyright @2025 Liberty NFT Marketplace Co, Ltd. All rights deserved.</p>
+  <p class="pb-4">Designed by O.Kenny 🖥</p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+header {
+    background-image: url('/disc/img/banner-bg.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    width: 100%;
+    height: auto;
+    padding-top: 1rem;
+}
+#explore {
+    background-image: url('/disc/img/dark-bg.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+#sectionC {
+    background-image: url('/disc/img/heading-bg.jpg');
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 100%;
+    height: auto;
+}
+.sectionC_title::before {
+    content: '';
+    position: absolute;
+    top: -3px;
+    width: 50px;
+    height: 1px;
+    background-color: white;
+}
+#sectionD {
+    background-image: url('/disc/img/dark-bg.jpg');
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 100%;
+    height: auto;
+}
+.sectionD_title::before {
+    content: '';
+    position: absolute;
+    top: -4px;
+    width: 50px;
+    height: 1px;
+    background-color: white;
+}
+footer {
+    background-image: url('/disc/img/heading-bg.jpg');
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 100%;
+    height: auto;
+}
